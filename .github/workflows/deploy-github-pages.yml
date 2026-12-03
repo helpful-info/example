@@ -3,7 +3,7 @@ env:
   # FEATURES:
   # ###########################################################################
   #
-  # The full public URL that the HIA-instance will use (Should start with `https://`)
+  # (Optional) The full public URL that the HIA-instance will use (Should start with `https://`)
   HIA_PUBLIC_URL: 'https://helpful-info.github.io/example/'
   #
   # For offline support: (set to 'true' / 'false')
@@ -27,6 +27,7 @@ env:
   SEARCH_API: '${{ vars.SEARCH_API }}'
   #
   # Enable Feedback-prompt on Sub-Category and Offer pages (set to 'true' / 'false')
+  #   - Requires configuration in the sheet for each region.
   NG_USE_FEEDBACK_PROMPT: 'true'
   #
   # Use the language-switcher to switch between Regions (set to 'true' / 'false')
