@@ -4,6 +4,7 @@ env:
   # ###########################################################################
   #
   # (Optional) The full public URL that the HIA-instance will use (Should start with `https://`)
+  #  - Only necessary to set when you want to override the (GitHub Pages) default URL.
   HIA_PUBLIC_URL: 'https://helpful-info.github.io/example/'
   #
   # For offline support: (set to 'true' / 'false')
